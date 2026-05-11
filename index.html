@@ -241,6 +241,36 @@
       font-weight: 700;
     }
 
+    /* ── Language Switcher (privacy localizations) ── */
+    .lang-switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: flex-start;
+      padding: 12px 0 32px;
+    }
+
+    .lang-switch a {
+      padding: 4px 10px;
+      border-radius: 6px;
+      background-color: #161B22;
+      border: 1px solid #30363D;
+      font-size: 0.85rem;
+      color: #C9D1D9;
+    }
+
+    .lang-switch a:hover {
+      background-color: #21262D;
+      color: #FFD400;
+      text-decoration: none;
+    }
+
+    .lang-switch a.active {
+      background-color: rgba(255, 212, 0, 0.12);
+      border-color: rgba(255, 212, 0, 0.45);
+      color: #FFD400;
+    }
+
     /* ── Privacy Policy ── */
     .privacy {
       padding: 64px 0 80px;
@@ -423,6 +453,15 @@
       <div class="container">
         <h2>Privacy Policy</h2>
         <p class="effective-date">Effective date: May 11, 2026</p>
+        <div class="lang-switch">
+          <a href="#privacy" class="active" hreflang="en">English</a>
+          <a href="privacy-he.html" hreflang="he">עברית</a>
+          <a href="privacy-es.html" hreflang="es">Español</a>
+          <a href="privacy-fr.html" hreflang="fr">Français</a>
+          <a href="privacy-de.html" hreflang="de">Deutsch</a>
+          <a href="privacy-pt-BR.html" hreflang="pt-BR">Português</a>
+          <a href="privacy-it.html" hreflang="it">Italiano</a>
+        </div>
 
         <div class="privacy-section">
           <h3>Summary</h3>
